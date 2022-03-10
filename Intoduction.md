@@ -10,7 +10,7 @@ Morgan: email: mduncan4@una.edu | duncanate<br>
 Jake: email: jking18@una.edu | DrFlamngo<br>
 Uriel: email:ukodia@una.edu | ukodia<br>
 Team Project:
-Occasion Gift Tracker
+Compatibility Calculator based on Movies
 
 Team Personality Enneagrams.
 Jake is a type 7. Sevens are extroverted, optimistic, versatile, and spontaneous. Playful, high-spirited, and practical, they can also misapply their many talents, becoming over-extended, scattered, and undisciplined. They constantly seek new and exciting experiences, but can become distracted and exhausted by staying on the go. They typically have problems with impatience and impulsiveness. At their Best: they focus their talents on worthwhile goals, becoming appreciative, joyous, and satisfied.
