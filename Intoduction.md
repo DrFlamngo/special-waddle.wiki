@@ -32,11 +32,11 @@ Team members Communication tools and resources:
 
 Special-Waddle will use Discord as a communications medium. The Special-Waddle team has a Discord server set up to accommodate communication during production. They are General, GitHub, Project-Planning, and an Off-topic channel. The Super-Duper-Hepta-Journey team will also use Heroku as a PaaS (Platform as a Service) to host our application.
 
-Team members and Tentative Production Schedule :
-Morgan: Available on Wednesdays and Fridays at 1:00 pm - 5:00 pm. 
-Brandon: Every Day
-David: Available on Mondays and Wednesdays until 3:00 pm and Friday all day.
-Jake: Available Mon, Tues, and Thurs: past 6:30pm, Wed all day
-Zach: Available Tues/Thurs 12:00p.m. - 6:00 p.m. Wed/Fri 2:00 - 7:00 p.m. Sat/Sun All Day.
-Uriel available Tu/Thu 12:00 pm -5:00 pm. M/W/F evening . Sunday all day.
+Team members and Tentative Production Schedule :<br>
+Morgan: Available on Wednesdays and Fridays at 1:00 pm - 5:00 pm. <br>
+Brandon: Every Day<br>
+David: Available on Mondays and Wednesdays until 3:00 pm and Friday all day.<br>
+Jake: Available Mon, Tues, and Thurs: past 6:30pm, Wed all day<br>
+Zach: Available Tues/Thurs 12:00p.m. - 6:00 p.m. Wed/Fri 2:00 - 7:00 p.m. Sat/Sun All Day.<br>
+Uriel available Tu/Thu 12:00 pm -5:00 pm. M/W/F evening . Sunday all day.<br>
 
