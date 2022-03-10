@@ -2,13 +2,13 @@ Welcome to Special-Waddle
 Repo About Us
 
 Team name:
-Special-Waddle
-Team members of Special Waddle:
-Zach: email: zcutshall@una.edu | xachcutshall
-Brandon: email: bcoplen@una.edu | brandoncoplen
-Morgan: email: mduncan4@una.edu | duncanate
-Jake: email: jking18@una.edu | DrFlamngo
-Uriel: email:ukodia@una.edu | ukodia
+Special-Waddle <br>
+Team members of Special Waddle:<br>
+Zach: email: zcutshall@una.edu | xachcutshall<br>
+Brandon: email: bcoplen@una.edu | brandoncoplen<br>
+Morgan: email: mduncan4@una.edu | duncanate<br>
+Jake: email: jking18@una.edu | DrFlamngo<br>
+Uriel: email:ukodia@una.edu | ukodia<br>
 Team Project:
 Occasion Gift Tracker
 
