@@ -24,9 +24,6 @@ Uriel is a type 9  personality who tends to be  accepting , optimistic, and adap
 
 Zach is a 9w1. A nine with a one wing desires peace of mind and world peace and fears being separated or lost from what they care about. Therefore, a nine with a one wing will feel inclined to bring order and routine to situations to avoid negative emotions.
 
-Therefore in a group setting, a negative to being a 9 would be that they tend to withdraw and not speak. Even if they have a good idea. A positive would be that they can relate to almost anyone, so it makes them really good peacemakers or negotiators.
-
-
 
 ## Team members Communication tools and resources:
 
