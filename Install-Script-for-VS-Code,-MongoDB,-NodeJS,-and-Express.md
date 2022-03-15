@@ -4,7 +4,7 @@ https://code.visualstudio.com/download
 
 ***
 
-Install MongoDB:<br>
+## Install MongoDB:<br>
 1:<br>
 Open the Extensions View.
 In Visual Studio Code, click the Extensions icon in the left navigation.
