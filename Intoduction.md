@@ -27,7 +27,7 @@ Zach is a 9w1. A nine with a one wing desires peace of mind and world peace and 
 
 ## Team members Communication tools and resources:
 
-Special-Waddle will use Discord as a communications medium. The Special-Waddle team has a Discord server set up to accommodate communication during production. They are General, GitHub, Project-Planning, and an Off-topic channel. The Super-Duper-Hepta-Journey team will also use Heroku as a PaaS (Platform as a Service) to host our application.
+Special-Waddle will use Discord as a communications medium. The Special-Waddle team has a Discord server set up to accommodate communication during production. They are General, GitHub, Project-Planning, and an Off-topic channel. The Special-Waddle team will also use Heroku as a PaaS (Platform as a Service) to host our application.
 
 ## Team members and Tentative Production Schedule :<br>
 Morgan: Available on Wednesdays and Fridays at 1:00 pm - 5:00 pm. <br>
