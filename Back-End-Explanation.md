@@ -34,3 +34,28 @@ https://github.com/DrFlamngo/special-waddle/blob/2745d7b0df26838bdac89c7c222e23e
 We use a PHP function to display the names of those who match you search query.
 
 https://github.com/DrFlamngo/special-waddle/blob/2745d7b0df26838bdac89c7c222e23e0a88dc885/matches.php#L17
+
+## How Did We Display The Info?
+
+We need to look at how documents are modeled in mongodb.
+
+https://www.mongodb.com/docs/manual/core/data-modeling-introduction/
+
+Note that movies are a embedded sub-document in each object.
+
+## How does our data make a round trip?
+
+To show you we will do a live demo. 
+
+Logan
+Avengers
+Looper
+The Batman
+Parasite
+John Wick
+
+We will check Atlas to see the object added.
+
+https://cloud.mongodb.com/v2/622a7c06ff5e5744920ec247#metrics/replicaSet/624caccf691be0189e843ef2/explorer/movieuser/user/find
+
+To make sure it makes a full trip we will search for matches using the movies above. Meaning Logan should be one of our matches.
