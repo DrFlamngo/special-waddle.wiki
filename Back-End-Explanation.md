@@ -47,7 +47,8 @@ Note that movies are a embedded sub-document in each object.
 
 To show you, we will do a live demo. 
 
-Logan <br>
+Name: Logan <br>
+Movies:<br>
 Avengers <br>
 Looper <br>
 The Batman <br>
