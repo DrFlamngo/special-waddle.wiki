@@ -25,3 +25,12 @@ https://github.com/DrFlamngo/special-waddle/blob/2745d7b0df26838bdac89c7c222e23e
 
 ### PUT
 https://github.com/DrFlamngo/special-waddle/blob/2745d7b0df26838bdac89c7c222e23e0a88dc885/add.php#L30
+
+
+***
+
+### Output
+
+We use a PHP function to display the names of those who match you search query.
+
+https://github.com/DrFlamngo/special-waddle/blob/2745d7b0df26838bdac89c7c222e23e0a88dc885/matches.php#L17
