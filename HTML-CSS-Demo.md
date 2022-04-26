@@ -23,6 +23,20 @@ This creates an array with all the img's from the img folder to be added to the 
 https://github.com/DrFlamngo/special-waddle/blob/main/javascript.js#:~:text=//%20Add%20image%20here,jpg%22%2C%22Pirates.jpg%22%5D%3B
 
 
-This first creates the position of the entire background from the left and then from the right.
+This 
+1. first creates a loop to create a card for each image until it reaches 100 cards.
+2.creates the position of the entire background from the left and then from the right. (posL/posT)<br>
+3. takes that area and creates a random number for the location of the card.<br>
+4. creates r for the rotation of each card.<br>
+5. creates a random num and uses it to select an image from the array. (l)<br>
+
 https://github.com/DrFlamngo/special-waddle/blob/main/javascript.js#:~:text=let%20posL%20%3D%20400,images/%22%2BimgArr%5Bnum%5D%3B
+
+This is what puts it all together <br>
+1. creates the background img using l<br>
+2. uses r to rotate it randomly <br>
+3. uses posL and posT to position it randomly<br>
+https://github.com/DrFlamngo/special-waddle/blob/main/javascript.js#:~:text=console.log(r)%3B-,%24(%22body%22).append(,)%3B,-%7D
+
+
 
