@@ -16,3 +16,12 @@ To do this we used a dependency manager called Composer to create files necessar
 
 
 ***
+
+We can now perform CRUD operations using PHP with Mongo operators.
+
+### GET
+https://github.com/DrFlamngo/special-waddle/blob/2745d7b0df26838bdac89c7c222e23e0a88dc885/compare.php#L41
+
+
+### PUT
+https://github.com/DrFlamngo/special-waddle/blob/2745d7b0df26838bdac89c7c222e23e0a88dc885/add.php#L30
