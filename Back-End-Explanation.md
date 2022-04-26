@@ -45,14 +45,14 @@ Note that movies are a embedded sub-document in each object.
 
 ## How does our data make a round trip?
 
-To show you we will do a live demo. 
+To show you, we will do a live demo. 
 
-Logan
-Avengers
-Looper
-The Batman
-Parasite
-John Wick
+Logan <br>
+Avengers <br>
+Looper <br>
+The Batman <br>
+Parasite <br>
+John Wick <br>
 
 We will check Atlas to see the object added.
 
